@@ -1,0 +1,674 @@
+@media (max-width: 767px)
+{
+    /*-------------------
+        Global styles
+    -------------------*/
+    :root
+    {
+        --font_size_title: 27px;
+        --font_size_title_small: 21px;
+    }
+
+
+
+    .bg_blue
+    {
+        padding: calc(var(--cont_padding) * 2) 0;
+    }
+
+
+    .bg_blue.negative_m
+    {
+        padding-bottom: 168px;
+    }
+
+
+
+    /*----------
+        More
+    ----------*/
+    .more
+    {
+        margin-top: 30px;
+    }
+
+
+
+    /*---------------
+        Page head
+    ---------------*/
+    .page_head
+    {
+        min-height: 160px;
+        padding: var(--cont_padding) 0 40px;
+    }
+
+
+    .page_head:after
+    {
+        bottom: -28px;
+        left: var(--cont_padding);
+
+        width: 52px;
+        height: 54px;
+    }
+
+
+    .page_head .bg
+    {
+        width: 100%;
+
+        transform: translateX(15%);
+    }
+
+
+    .page_head .bg:before
+    {
+        background: linear-gradient(90deg, #0084b9 0%, rgba(0, 132, 185, .65) 100%);
+    }
+
+
+    .page_head .bg:after
+    {
+        display: none;
+    }
+
+
+    .page_title
+    {
+        font-size: 34px;
+    }
+
+
+
+    /*----------------
+        Block head
+    ----------------*/
+    .block_head,
+    .block_head.small_m,
+    .block_head.big_m,
+    .block_head.biggest_m
+    {
+        margin-bottom: 30px;
+    }
+
+
+    .block_head .desc
+    {
+        margin-top: 16px;
+    }
+
+
+
+    /*-------------------
+        First section
+    -------------------*/
+    .first_section
+    {
+        padding-block: 28px 0;
+    }
+
+
+    .first_section .bg
+    {
+        position: relative;
+
+        width: 100%;
+        margin-bottom: 20px;
+        padding-inline: var(--cont_padding);
+
+        border-radius: 20px;
+    }
+
+
+    .first_section .bg:after
+    {
+        display: none;
+    }
+
+
+    .first_section .bg img,
+    .first_section .bg video
+    {
+        height: auto;
+
+        border-radius: inherit;
+    }
+
+
+    .first_section .cont
+    {
+        gap: 28px;
+    }
+
+
+    .first_section .info
+    {
+        text-align: left;
+
+        text-shadow: none;
+    }
+
+
+    .first_section .info .title
+    {
+        font-size: 30px;
+    }
+
+
+    .first_section .info .desc
+    {
+        font-size: 16px;
+    }
+
+
+    .first_section .phone
+    {
+        position: relative;
+
+        display: flex;
+        align-content: center;
+        align-items: center;
+        flex-direction: row;
+        flex-wrap: wrap;
+        justify-content: flex-end;
+
+        width: 312px;
+        max-width: 100%;
+        height: 40px;
+        margin-left: 1px;
+
+        font-size: 16px;
+        font-weight: 700;
+
+        border-radius: 0 5px 5px 0;
+        background: #f0f6f9;
+        text-shadow: none;
+    }
+
+
+    .first_section .phone div:first-child
+    {
+        position: absolute;
+        top: 50%;
+        left: -1px;
+
+        display: flex;
+        align-content: center;
+        align-items: center;
+        flex-wrap: wrap;
+        justify-content: center;
+
+        width: 166px;
+        height: 46px;
+        padding-right: 6px;
+
+        transform: translateY(-50%);
+
+        background: url(../images/bg_mob_phone.svg) 0 0/100% 100% no-repeat;
+
+        filter: drop-shadow(0 4px 30px rgba(0, 0, 0, .05));
+    }
+
+
+    .first_section .phone div:first-child span
+    {
+        display: none;
+    }
+
+
+    .first_section .phone a
+    {
+        display: block;
+
+        width: 147px;
+
+        font-size: 16px;
+        font-weight: 700;
+
+        color: #131313;
+    }
+
+
+    .first_section .feedback
+    {
+        order: 3;
+    }
+
+
+    .first_section .feedback .data
+    {
+        padding: 20px 10px 0;
+
+        border-radius: 0;
+        background: none;
+    }
+
+
+    .first_section .feedback .desc
+    {
+        padding-inline: 16px;
+
+        font-size: 12px;
+        line-height: normal;
+    }
+
+
+    .first_section .feedback .form
+    {
+        margin-top: 15px;
+        margin-left: 0;
+        padding: 20px;
+
+        border-radius: 10px;
+        background: #fff;
+        box-shadow: 0 4px 10px 0 rgba(0, 0, 0, .03);
+    }
+
+
+    .first_section .feedback .form > *,
+    .first_section .feedback .form > *.submit
+    {
+        width: 100%;
+        margin-left: 0;
+    }
+
+
+    .first_section .feedback .form .line
+    {
+        margin-bottom: 10px;
+    }
+
+
+
+    .first_section .promo
+    {
+        position: relative;
+        bottom: 0;
+        left: 0;
+
+        margin-inline: auto;
+        margin-top: 28px;
+        margin-bottom: -30px;
+        padding: 30px;
+    }
+
+
+    .first_section .promo .icon
+    {
+        width: 72px;
+        height: 72px;
+    }
+
+
+    .first_section .promo .title
+    {
+        max-width: calc(100% - 90px);
+
+        font-size: 18px;
+    }
+
+
+    .first_section .promo .link
+    {
+        margin-top: 10px;
+    }
+
+
+    .first_section .promo .link a
+    {
+        padding: 10px 20px;
+    }
+
+
+
+    /*---------------------
+        What we offered
+    ---------------------*/
+    .what_we_offered
+    {
+        margin-top: var(--cont_padding);
+    }
+
+
+    .what_we_offered .data
+    {
+        width: 100%;
+    }
+
+
+    .what_we_offered .video_link
+    {
+        width: 100%;
+        margin-top: var(--cont_padding);
+    }
+
+
+
+    /*----------------
+        Error page
+    ----------------*/
+    .error_page .cont
+    {
+        gap: 5px;
+    }
+
+
+    .error_page .icon img
+    {
+        width: 280px;
+    }
+
+
+    .error_page .link a
+    {
+        min-width: 156px;
+        padding: 10px 13px;
+    }
+
+
+
+    /*----------
+        Rate
+    ----------*/
+    .rate .item
+    {
+        padding: 20px;
+    }
+
+
+    .rate .item .logo
+    {
+        height: 30px;
+    }
+
+
+    .rate .item .stars img
+    {
+        width: 16px;
+        height: 16px;
+    }
+
+
+
+    /*---------------------
+        Danville movers
+    ---------------------*/
+    .danville_movers .data
+    {
+        width: 100%;
+
+        gap: 16px;
+    }
+
+
+    .danville_movers .image
+    {
+        width: 100%;
+        margin-top: var(--cont_padding);
+    }
+
+
+
+    /*-----------------
+        Contacts us
+    -----------------*/
+    .contacts_us .info
+    {
+        width: 100%;
+    }
+
+
+    .contacts_us .feedback
+    {
+        width: 100%;
+        margin-top: var(--cont_padding);
+        padding: 0;
+
+        border-radius: 0;
+        box-shadow: none;
+    }
+
+
+
+    /*-------------------
+        Video reviews
+    -------------------*/
+    .video_reviews .row > *
+    {
+        width: calc(50% - var(--cont_padding));
+    }
+
+
+
+    /*-------------
+        Reviews
+    --------------*/
+    .reviews .row
+    {
+        margin-left: 0;
+    }
+
+
+    .reviews .row > *
+    {
+        width: 100%;
+        margin-left: 0;
+    }
+
+
+
+    /*------------
+        Why we
+    ------------*/
+    .why_we .data
+    {
+        padding: var(--cont_padding);
+    }
+
+
+    .why_we .notice
+    {
+        flex-wrap: wrap;
+
+        margin-top: var(--cont_padding);
+
+        gap: var(--cont_padding);
+    }
+
+
+
+    /*-----------------
+        What expect
+    -----------------*/
+    .what_expect .block_head
+    {
+        width: 100%;
+    }
+
+
+    .what_expect .video_link
+    {
+        width: 100%;
+        margin-top: var(--cont_padding);
+    }
+
+
+
+    /*----------------
+        What we do
+    ----------------*/
+    .what_we_do .data
+    {
+        padding: var(--cont_padding);
+    }
+
+
+    .what_we_do .row
+    {
+        margin-left: 0;
+    }
+
+
+    .what_we_do .row > *
+    {
+        width: 100%;
+        margin-left: 0;
+    }
+
+
+
+    /*-------------
+        Gallery
+    -------------*/
+    .gallery .row
+    {
+        margin-bottom: calc(var(--cont_padding) * -.5);
+        margin-left: calc(var(--cont_padding) * -.5);
+
+        --gap: 12px;
+    }
+
+
+    .gallery .row > *
+    {
+        width: calc(33.333% - var(--cont_padding) / 2);
+        margin-bottom: calc(var(--cont_padding) / 2);
+        margin-left: calc(var(--cont_padding) / 2);
+    }
+
+
+    .gallery .item .thumb
+    {
+        height: 100px;
+    }
+
+    .gallery .item .thumb.hx2
+    {
+        height: 212px;
+    }
+
+    .gallery .item .thumb.hx3
+    {
+        height: 324px;
+    }
+
+
+
+    /*------------
+        Footer
+    ------------*/
+    footer .cont
+    {
+        gap: var(--cont_padding);
+    }
+
+
+    footer .bottom .cont
+    {
+        gap: 12px;
+    }
+
+
+    footer .get_btn
+    {
+        width: 140px;
+        padding: 10px 13px;
+    }
+
+
+    footer .row
+    {
+        margin-left: 0;
+    }
+
+
+    footer .row .col,
+    footer .row .col.big_w
+    {
+        width: 100%;
+        margin-left: 0;
+    }
+
+
+    footer .links .items,
+    footer .links .items.columns
+    {
+        display: block;
+
+        column-gap: var(--cont_padding);
+        column-count: 2;
+    }
+
+
+    footer .links .items > * + *,
+    footer .links .items.columns > * + *
+    {
+        margin-top: 12px;
+    }
+
+
+    footer .title
+    {
+        font-size: 16px;
+    }
+
+
+    footer .work_time .items
+    {
+        display: flex;
+        align-content: flex-start;
+        align-items: flex-start;
+        flex-direction: row;
+        flex-wrap: wrap;
+        justify-content: space-between;
+    }
+
+
+    footer .work_time .items > *
+    {
+        display: flex;
+        flex-direction: column;
+
+        width: calc(50% - var(--cont_padding) / 2);
+
+        gap: 4px;
+    }
+
+
+    footer .copyright
+    {
+        gap: 12px;
+    }
+
+
+    footer .location
+    {
+        width: 100%;
+    }
+
+
+
+    /*-----------
+        PopUp
+    -----------*/
+    .modal
+    {
+        width: 400px;
+
+        background: var(--bg);
+    }
+
+
+    .modal .data
+    {
+        width: 100%;
+    }
+
+
+
+    .modal .image
+    {
+        display: none;
+    }
+}
